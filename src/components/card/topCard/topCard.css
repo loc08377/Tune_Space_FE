@@ -1,0 +1,114 @@
+.track_card {
+  background: linear-gradient(180deg, #241f36 50%, #07102c 100%);
+  border-radius: 20px;
+  width: 380px;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+  transition: transform 0.3s ease;
+}
+
+.track_card.small {
+  transform: scale(0.85);
+  transform-origin: center center;
+}
+
+.track_card:hover {
+  transform: translateY(-10px);
+}
+
+.track_card.middle_card:hover {
+  transform: translateY(-50px);
+}
+
+.track_card.middle_card {
+  transform: translateY(-40px);
+}
+
+.track_card.middle_card .image,
+.buttton-custom,
+.nameSong,
+.nameArtist,
+.lisTeners {
+  transform: translateY(-40px);
+}
+
+.track_card.middle_card .image_wrapper img {
+  height: 420px;
+}
+
+.image_wrapper {
+  position: relative;
+  border-radius: 15px 15px 0 0;
+  overflow: hidden;
+  margin: 30px;
+  transition: all 0.3s ease;
+}
+
+.image_wrapper img {
+  width: 100%;
+  display: block;
+  transition: 0.3s ease;
+}
+
+.image_wrapper:hover img {
+  opacity: 0.6;
+  transform: scale(1.03);
+}
+
+.play_button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: #000;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 10; /* thêm dòng này */
+}
+
+.image_wrapper:hover .play_button {
+  opacity: 1;
+}
+
+.track_card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px 15px 15px 15px;
+}
+
+.track_card h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 15px 20px 5px;
+  color: #fff;
+}
+
+.track_card .artist {
+  font-size: 0.95rem;
+  color: #a0a0a0;
+  margin: 0 20px 10px;
+}
+
+.track_card .listeners {
+  font-size: 0.9rem;
+  color: #a0a0a0;
+  margin: 0 20px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.track_card .listeners::before {
+  content: "🎧";
+  margin-right: 8px;
+}

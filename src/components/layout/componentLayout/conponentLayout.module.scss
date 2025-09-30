@@ -1,0 +1,24 @@
+
+.container_layoutTop_custom {
+    margin: 0 auto;
+    // text-align: center;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color_footer);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.description {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+

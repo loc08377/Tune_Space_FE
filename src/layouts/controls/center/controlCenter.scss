@@ -1,0 +1,49 @@
+//controls centerplayer_controls_center
+.player_controls_center_container {
+    flex-grow: 1;
+    max-width: 40vw;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    @media (max-width: 600px) {
+        max-width: unset;
+        flex-grow: unset;
+    }
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.color-active-1 {
+    color: var(--color_active_1);
+}
+
+.color-active-2 {
+    color: var(--color_active_2);
+}
+
+.color-no-active,
+.btn-play-center {
+    color: var(--color_footer);
+}
+
+.track-ref-child {
+    background-color: var(--bg_track_ref_chidl);
+}
+.track-ref {
+    background-color: var(--bg_track_ref);
+}
+.time-track-ref {
+    color: var(--color_footer);
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: 600px) {
+        gap: 5px;
+    }
+}

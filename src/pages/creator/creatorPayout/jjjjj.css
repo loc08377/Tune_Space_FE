@@ -1,0 +1,32 @@
+.marquee-container {
+  width: 100%;
+  overflow: hidden;       /* ẩn chữ ra ngoài */
+  white-space: nowrap;    /* giữ chữ trên 1 dòng */
+}
+
+.marquee-text {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: red;
+  animation: marquee-loop 20s linear infinite;
+}
+
+@keyframes marquee-loop {
+  0% {
+    transform: translateX(100%);  /* bắt đầu ngoài phải */
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;                   /* fade in */
+  }
+  90% {
+    opacity: 1;                   /* giữ chữ hiển thị */
+  }
+  95% {
+    opacity: 0;                   /* fade out trước khi biến mất */
+  }
+  100% {
+    transform: translateX(-100%); /* chạy ra ngoài trái */
+    opacity: 0;
+  }
+}

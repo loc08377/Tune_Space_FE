@@ -1,0 +1,119 @@
+/* Tất cả phần tử đều có hiệu ứng mượt */
+#main-content,
+#header,
+#right-sidebar,
+#separator-sidebar,
+#player-footer {
+  transition: all 0.3s ease-in-out;
+  will-change: transform, margin;
+  z-index: 10;
+}
+/* van loc */
+.bg_sider_bar_right-content {
+  background-color: #64748b;
+  background-color: var(--bg_content);
+  color: #dadada;
+}
+
+.bg_sider_bar_right-content-active {
+  background-color: #334155;
+  color: var(--color_sider_bar_left);
+  background-color: var(--bg_content_active);
+}
+
+.color_sider_bar_right-content {
+  color: #ffffff;
+}
+
+/* van loc  */
+#header {
+  z-index: 11;
+}
+
+/* Footer MẶC ĐỊNH bị ẩn */
+#player-footer {
+  transform: translateY(100%);
+  background-color: var(--bg_footer);
+}
+
+/* Khi footer-shown → hiển thị footer */
+.footer-shown #player-footer {
+  transform: translateY(0);
+}
+
+/* Khi footer bị ẩn (mặc định) → content chiếm toàn bộ chiều cao */
+#main-content {
+  height: calc(100vh - 64px); /* 64px = header */
+}
+
+#right-sidebar,
+#separator-sidebar {
+  height: 100vh;
+}
+
+.footer-shown #main-content {
+  height: calc(100vh - 144px);
+}
+
+.footer-shown #right-sidebar,
+.footer-shown #separator-sidebar {
+  height: calc(100vh - 80px);
+}
+
+/* Sidebar phải mặc định */
+#right-sidebar {
+  width: 320px;
+  transform: translateX(100%);
+  position: fixed;
+  right: 0;
+  top: 0;
+  background-color: #170f23;
+  background-color: var(--bg_sider_bar_right);
+}
+
+/* Sidebar trái mặc định */
+#separator-sidebar {
+  background-color: var(--sider_bar_left);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Khi mở sidebar phải */
+.sidebar-open #right-sidebar {
+  transform: translateX(0);
+}
+.sidebar-open #main-content,
+.sidebar-open #header {
+  margin-right: 320px;
+}
+
+/* Kết hợp mở sidebar và hiện footer */
+.sidebar-open.footer-shown #main-content,
+.sidebar-open.footer-shown #header {
+  margin-right: 320px;
+}
+
+.sidebar-open.footer-shown #right-sidebar,
+.sidebar-open.footer-shown #separator-sidebar {
+  height: calc(100vh - 80px);
+}
+
+.sidebar-icon {
+  color: var(--color_sider_bar_left) !important;
+}
+.sidebar-icon-a:hover {
+  background-color: var(--hover_black_dusty) !important;
+}
+

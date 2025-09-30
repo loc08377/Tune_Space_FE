@@ -1,0 +1,26 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 90px;
+    background: linear-gradient(to bottom, #23364a, #141f2b);
+    width: 100%;
+
+    position: fixed; // cần thiết nếu bạn không rely 100% vào Bootstrap
+    bottom: 0; // vì là thanh control dưới cùng
+    left: 0;
+    z-index: 1042; // cao hơn z-index của wrapper-recommend (1041)
+
+    transform: translateY(100%);
+    transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1); /* Tốc độ hiệu ứng */
+
+    @media (max-width: 600px) {
+        height: 70px;
+        padding: 0;
+    }
+}
+
+.show-control{
+    transform: translateY(0);
+}

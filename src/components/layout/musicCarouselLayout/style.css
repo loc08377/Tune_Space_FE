@@ -1,0 +1,104 @@
+/* TITLES */
+.titlea {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+  color: var(--color_footer);
+}
+
+@media (min-width: 768px) {
+  .titlea {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+}
+
+/* DESCRIPTION */
+.descriptiona {
+  font-size: 0.875rem;
+  color: #a0a0a0;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  max-width: 100%;
+}
+
+/* SWIPER WRAPPER & NAVIGATION */
+.wrapper-custom {
+  position: relative; /* nav absolute theo container */
+  padding: 0;
+}
+.swiper {
+  padding-bottom: 20px;
+}
+
+@media (min-width: 640px) {
+  .swiper {
+    padding-bottom: 25px;
+  }
+}
+
+/* NAVIGATION CĂN CHUẨN VỚI SLIDE */
+.custom-navigation {
+  position: absolute;
+  top: 45%;
+  left: -20px; /* match padding swiper breakpoints */
+  right: -20px;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+@media (min-width: 640px) {
+  .custom-navigation {
+    left: -10px; /* đẩy ra ngoài nhiều hơn trên desktop */
+    right: -10px;
+  }
+}
+
+/* Ẩn trên điện thoại */
+@media (max-width: 639px) {
+  .custom-navigation {
+    display: none;
+  }
+}
+.custom-navigation .swiper-button-prev,
+.custom-navigation .swiper-button-next {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: all;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+  font-family: swiper-icons;
+  font-size: 20px;
+  text-transform: none;
+  line-height: 1;
+}
+
+/* SELLER CARDS */
+.seller-a {
+  border: 1px solid rgba(100, 180, 255, 0.2);
+  box-shadow: 0 0 20px rgba(100, 180, 255, 0.08);
+  transition: box-shadow 0.3s ease;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.seller-a-vip {
+  border: 1px solid gold;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}

@@ -1,0 +1,70 @@
+.seller-card {
+  border: 1px solid rgba(100, 180, 255, 0.2);
+  box-shadow: 0 0 20px rgba(100, 180, 255, 0.08);
+  transition: box-shadow 0.3s ease;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  background-color: var(--bg_black_dusty);
+}
+
+.seller-card img {
+  width: 45px;
+  height: 45px;
+  /* border-radius: 10px; */
+  color: var(--color_footer);
+}
+
+.eth-value {
+  color: #9ca3af;
+  font-size: 0.999rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 280px; 
+}
+
+.seller-card p {
+  margin: 0;
+  max-width: 300px;
+  /* overflow: hidden; */
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--color_footer);
+}
+
+.seller-card:hover {
+  box-shadow: 0 0 30px rgba(100, 180, 255, 0.15);
+}
+
+.icon-container {
+  display: none; 
+}
+
+.seller-card:hover .icon-container {
+  display: flex; 
+}
+
+.icon {
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.icon:hover {
+  color: #00aaff; 
+}
+
+/* Thêm vào cuối file longCard.css */
+@media (max-width: 768px) {
+  .premium-text {
+    display: none !important;
+  }
+  
+  .premium-song {
+    border: 2px solid #f59e0b;
+  }
+}
+

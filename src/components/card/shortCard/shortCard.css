@@ -1,0 +1,49 @@
+.card_custom {
+  width: 300px;
+  padding: 1px;
+
+}
+
+.album_container {
+  padding: 5px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.album_cover {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  margin-bottom: 5px;
+}
+
+.album_cover:hover {
+  transform: scale(1.05); 
+}
+
+.album_title {
+  color: var(--color_footer); 
+  font-size: 19px;
+  margin: 20px 0 10px;
+}
+
+.artist_name {
+  color: #00ffcc; 
+  font-size: 1.2em;
+  margin: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.album_container p {
+  font-size: 17px;
+}

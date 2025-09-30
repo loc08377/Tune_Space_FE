@@ -1,0 +1,48 @@
+.left-section {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1.5rem;
+    padding: 1.5rem 2rem;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(8px);
+
+    @media (min-width: 768px) {
+        flex-direction: row;
+        padding: 2rem;
+    }
+
+    &__content {
+        z-index: 10;
+        width: 100%;
+        margin-bottom: 1.5rem;
+        margin-right: 3.5rem;
+
+        @media (min-width: 768px) {
+            width: 50%;
+            margin-bottom: 0;
+        }
+
+        .title {
+            font-size: 1.875rem; /* text-3xl */
+            font-weight: 800;
+            color: white;
+
+            @media (min-width: 768px) {
+                font-size: 2.25rem; /* text-4xl */
+            }
+        }
+
+        .description {
+            font-size: 0.875rem;
+            color: #d1d5db; /* gray-300 */
+            line-height: 1.6;
+
+            @media (min-width: 768px) {
+                font-size: 1rem;
+            }
+        }
+    }
+}

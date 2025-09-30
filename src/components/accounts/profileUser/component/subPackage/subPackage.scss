@@ -1,0 +1,145 @@
+.premium-card,
+.Normal-card,
+.vip-card,
+.student-card {
+  border-radius: 20px;
+  padding: 24px;
+  color: #ffffff;
+  min-height: 420px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  h4 {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+
+  .fs-5,
+  .fs-6 {
+    text-align: left;
+  }
+
+  .infomation-subPackage {
+    margin-top: 20px;
+    text-align: left;
+
+    h4 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      margin: 0.25rem 0;
+    }
+  }
+
+  .btn-subPackage {
+    align-self: flex-start;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    color: white;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    font-weight: 500;
+
+    &:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+
+// Màu nền gradient cụ thể từng gói
+.premium-card {
+  background: linear-gradient(135deg, #8e44ad, #c0392b);
+  .btn-subPackage {
+    background: linear-gradient(135deg, #be1a43, #ff1900);
+  }
+}
+
+.Normal-card {
+  background: linear-gradient(135deg, #a5a3a2, #4b4b49);
+  .btn-subPackage {
+    background: linear-gradient(135deg, #363634, #745450);
+  }
+}
+
+.vip-card {
+  border-radius: 20px;
+  padding: 24px;
+  min-height: 420px;
+  max-width: 350px;
+  box-shadow: 0 10px 30px rgba(66, 232, 25, 0.15);
+  border: solid 0.3px yellow;
+  .btn-subPackage {
+    background: linear-gradient(135deg, #acacac, #e2e2e2);
+    color: #fff;
+    border-radius: 8px;
+  }
+
+  h4 {
+    font-weight: bold;
+    font-size: 1.6rem;
+  }
+}
+
+.student-card {
+  background: linear-gradient(135deg, #1c191d, #534240);
+  .btn-subPackage {
+    background: linear-gradient(135deg, #70706c, #b15147);
+  }
+}
+
+.vip-glass-card {
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  transition: all 0.3s ease;
+
+  .content {
+    
+    z-index: 1;
+    position: relative;
+  }
+
+  p {
+    font-size: 1rem;
+    color: white
+  }
+
+  h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white
+  }
+
+  .btn-glass-action {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 10px 20px;
+    color: var(--text_color_profile_content);
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.05);
+    }
+  }
+}

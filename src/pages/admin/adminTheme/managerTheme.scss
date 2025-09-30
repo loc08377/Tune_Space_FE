@@ -1,0 +1,101 @@
+/* Giao diện giống modal nhưng không cần modal */
+
+
+
+
+
+
+
+
+
+.content__item--container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  grid-gap: 20px;
+}
+
+.content__item--theme img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: filter 0.3s ease;
+}
+
+.content__item--theme h4 {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.item__theme--display {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.item__theme--actions {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+}
+
+.item__theme--actions button {
+  width: 100px;
+  height: 24px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  font-size: 10px;
+  color: #fff;
+  border: 1px solid #fff;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.item__theme--actions button:first-child {
+  background-color: var(--green-color);
+  border: none;
+}
+
+.item__theme--actions button:first-child:hover {
+  background-color: var(--dark-green);
+}
+
+.item__theme--actions button:last-child {
+  background-color: transparent;
+}
+
+.item__theme--display:hover .item__theme--actions {
+  display: flex;
+}
+
+.item__theme--display:hover img {
+  filter: brightness(50%);
+}
+
+.theme__add {
+    cursor: pointer;
+    border: 2px dashed #ccc;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+
+    &:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: #999;
+    }
+
+    .add__theme--btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        padding: 30px;
+        color: #666;
+    }
+}
+

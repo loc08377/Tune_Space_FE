@@ -1,0 +1,13 @@
+.container_custom {
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1560px) {
+  .container_custom {
+    max-width: 1450px;
+  }
+}

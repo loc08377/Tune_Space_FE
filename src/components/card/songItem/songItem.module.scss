@@ -1,0 +1,37 @@
+.song_prefix {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px; /* hoặc tùy ý */
+}
+.number_title {
+  -webkit-text-stroke: 1.5px #fff;
+  opacity: 0.7;
+  font-weight: 600;
+  color: rgba(74, 144, 226, 0);
+  font-size: 32px;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  min-width: 38px;
+
+  .is-top-rank-1,
+  .is-top-rank-2,
+  .is-top-rank-3 {
+    color: rgba(74, 144, 226, 0);
+  }
+
+  &.is-top-rank-1 {
+    -webkit-text-stroke-color: #4a90e2;
+  }
+  &.is-top-rank-2 {
+    -webkit-text-stroke-color: #50e3c2;
+  }
+  &.is-top-rank-3 {
+    -webkit-text-stroke-color: #e35050;
+  }
+}
+.song_title_rank {
+  color: hsla(0, 0%, 100%, 0.5);
+  font-size: 15px;
+}

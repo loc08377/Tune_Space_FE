@@ -1,0 +1,142 @@
+/* Giao diện chính */
+.song-item {
+  padding: 12px 10px;
+  border-bottom: 1px solid #3b3753;
+  transition: background-color 0.2s ease;
+}
+.song-item:hover {
+  background-color: var(--bg_content_hover);
+  cursor: pointer;
+}
+.album-cover {
+  max-width: 100%;
+  border-radius: 10px;
+}
+.btn-play {
+  background-color: #a456f0;
+  border: none;
+}
+.btn-play:hover {
+  background-color: #9244e0;
+}
+.song-cover {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 12px;
+}
+.song-title {
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+.song-artist {
+  text-decoration: none;
+  font-size: 0.85rem;
+  color: var(--color_footer);
+}
+.song-artist:hover {
+  text-decoration: underline;
+  color: #a456f0;
+}
+.song-album,
+.song-duration {
+  color: var(--color_footer);
+  font-size: 0.9rem;
+}
+.song-album {
+  font-style: italic;
+}
+.song-header {
+  padding: 8px 10px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--color_footer);
+  border-bottom: 1px solid #3b3753;
+  letter-spacing: 1px;
+}
+.small-text {
+  font-size: 0.9rem;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color_footer);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--color_footer);
+  margin-bottom: 50px;
+  line-height: 1.5;
+  max-width: 940px;
+}
+
+.container_layoutTop_custom {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.container-customa {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+@media (max-width: 992px) {
+  .song-header .col-4,
+  .song-header .col-2,
+  .song-item .col-4,
+  .song-item .col-2 {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .song-cover {
+    width: 36px;
+    height: 36px;
+  }
+
+  .song-title {
+    font-size: 0.95rem;
+  }
+
+  .song-artist {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .btn-play {
+    width: 100%;
+  }
+
+  .album-cover {
+    max-width: 80%;
+  }
+
+  .description {
+    padding: 0 10px;
+  }
+}
+
+.a {
+  height: 73vh;
+  position: sticky;
+  top: 100px;
+  z-index: auto;
+}

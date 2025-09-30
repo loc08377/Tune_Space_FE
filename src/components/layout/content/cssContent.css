@@ -1,0 +1,92 @@
+.custom-col {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+
+  .tracks {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+
+.promo-box {
+  background: linear-gradient(to bottom, #141f2b, #141f2b);
+  color: white;
+  border-radius: 20px;
+  padding: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.promo-box h1 {
+  font-weight: 800;
+}
+
+.promo-box p {
+  color: #cfc0d9;
+}
+
+.headphone-img {
+  max-width: 300px;
+}
+
+@media (max-width: 768px) {
+  .headphone-img {
+      margin-top: 30px;
+  }
+}
+
+.imageCardContent {
+  margin-left: 100px;
+}
+
+/* Hiệu ứng chuyển động nổi */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(-3%);
+  }
+  50% {
+    transform: translateY(3%);
+  }
+}
+
+.float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Card khi hover và active */
+.music-card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateX(4px);
+}
+.music-card.active {
+  background: rgba(255, 255, 255, 0.12);
+}
+/* đây nè */
+/* Hiệu ứng viền phát sáng */
+.glow-card {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+}
+.glow-card::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -2px;
+  background: linear-gradient(135deg, #a654b3, #9160e6);
+  filter: blur(8px);
+  opacity: 0.5;
+  transition: opacity 0.3s ease-in-out;
+}
+.glow-card:hover::before {
+  opacity: 0.8;
+}
+
+/* Hiệu ứng nhấp nháy nhẹ */
+
+.pulse {
+  animation: pulse 2.5s infinite;
+}
+
+

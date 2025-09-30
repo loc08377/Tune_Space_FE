@@ -1,0 +1,84 @@
+.defautl-profile {
+}
+
+.profile-header {
+    // background-image: url(../../../../../../assets//images/banner-defautl-profile.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    height: 20vh;
+    text-align: center;
+    position: relative;
+}
+
+.container-body {
+    position: absolute;
+    top: 16%;
+
+    left: 28%;
+}
+
+.profile-header .verified {
+    color: #1da1f2;
+}
+
+.profile-header .social-icons i {
+    margin: 0 10px;
+    color: white;
+}
+
+.profile-info {
+    background-color: #2c2c2e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: -50px;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-info .info-item {
+    margin-bottom: 10px;
+}
+
+.payment-info {
+    -ms-overflow-style: none; /* IE, Edge */
+    scrollbar-width: none; /* Firefox */
+    max-height: 80vh;
+    background-color: #2c2c2e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.payment-info::-webkit-scrollbar {
+    height: 1px; /* Chiều ngang của thanh scroll */
+}
+
+.payment-info::-webkit-scrollbar-thumb {
+    background-color: rgb(90, 43, 43); /* Màu thanh kéo */
+    border-radius: 9999px; /* Bo tròn nếu thích */
+}
+
+.payment-info::-webkit-scrollbar-track {
+    background: transparent; /* Track trong suốt */
+}
+
+/* Firefox support */
+.payment-info {
+    scrollbar-width: thin; /* Thu nhỏ thanh scroll (Firefox) */
+    scrollbar-color: #171718 transparent; /* Màu thumb và track (Firefox) */
+}
+
+.payment-info h2 {
+    color: #ff9800;
+}
+
+.payment-card {
+    background-color: #1c1c1e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.payment-card img {
+    max-width: 100%;
+}

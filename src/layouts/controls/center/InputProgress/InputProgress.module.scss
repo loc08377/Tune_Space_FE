@@ -1,0 +1,77 @@
+/* InputProgress.module.scss */
+.progress_input {
+  width: 100%;
+  -webkit-appearance: none;
+  background-color: grey;
+  height: 3px;
+  background-image: linear-gradient(#9b4de0, #9b4de0);
+  background-repeat: no-repeat;
+  border: none;
+  position: relative;
+
+  &:hover {
+    border-radius: 100px;
+    padding: 3px 0;
+    cursor: pointer;
+  }
+
+  /* Ẩn ::after mặc định */
+  &::after {
+    display: none;
+  }
+
+  /* Chỉ hiện ::after khi là VIP marker */
+  &.vip-marker::after {
+    display: block;
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2px;
+    height: 10px;
+    background: yellow;
+    left: var(--marker-position);
+    pointer-events: none;
+  }
+
+  @media (max-width: 600px) {
+    background-image: linear-gradient(#fff, #fff);
+  }
+}
+
+/* Thumb */
+::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 0px;
+  width: 0px;
+  background-color: #9b4de0;
+  transition: linear 0.1s;
+  border-radius: 50%;
+
+  @media (max-width: 600px) {
+    background-color: #fff;
+  }
+}
+
+.progress_input:hover::-webkit-slider-thumb {
+  padding: 6px;
+  transition: linear 0.1s;
+}
+
+.blur_input {
+  padding: 3px 0;
+  border-radius: 50px;
+}
+
+.blur_input::-webkit-slider-thumb {
+  width: 13px;
+  height: 13px;
+}
+
+/* Mobile: thumb luôn hiện */
+@media (max-width: 600px) {
+  .progress_input::-webkit-slider-thumb {
+    padding: 6px;
+    transition: linear 0.1s;
+  }
+}

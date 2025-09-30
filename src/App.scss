@@ -1,0 +1,42 @@
+.App {
+    position: relative;
+    min-height: 100vh;
+    background-image: var(--backgroundImg);
+    background-color: var(--bgMain);
+    font-family: "Poppins", "Roboto", sans-serif;
+    color: #f2f2f2;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    z-index: 2;
+}
+
+
+/* Glow effect chung */
+.glow {
+    position: absolute;
+    width: 45%;
+    height: 70%;
+    border-radius: 90%;
+    filter: blur(140px);
+    opacity: 0.5;
+    z-index: 0;
+}
+
+/* Glow bên trái màu hồng → tím */
+.pink-left-glow {
+    top: -150px;
+    left: 5%;
+    background: var(--bg-gradient-pink-purple);
+}
+
+/* Glow bên phải màu xanh → tím */
+.pink-right-glow {
+    top: -200px;
+    right: 5%;
+    background: var(--bg-gradient-blue-purple);
+}
+
+html {
+    scroll-behavior: smooth;
+}

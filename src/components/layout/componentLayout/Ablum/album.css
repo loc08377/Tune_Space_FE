@@ -1,0 +1,68 @@
+.title {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: #d3d3d3;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 1rem;
+  color: #a0a0a0;
+  margin-bottom: 50px;
+  line-height: 1.5;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.music-cardAblum {
+  border-radius: 20px;
+  padding: 15px;
+  text-align: center;
+  color: white;
+  width: 250px; 
+
+  /* Viền mỏng, xanh dương mờ nhẹ */
+  border: 1px solid rgba(100, 180, 255, 0.2);
+
+  /* Glow xanh dương nhè nhẹ */
+  box-shadow: 0 0 20px rgba(100, 180, 255, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.music-cardAblum:hover {
+  /* Khi hover, glow sáng hơn tí nữa */
+  box-shadow: 0 0 18px rgba(100, 180, 255, 0.15);
+}
+
+
+.music-cardAblum h5 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.music-cardAblum p {
+  color: #94a3b8;
+  margin-bottom: 1px;
+}
+
+.music-cardAblum a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.music-cardAblum a:hover {
+  text-decoration: underline;
+}
+
+.arrow {
+  display: inline-block;
+  margin-left: 8px;
+  transition: transform 0.3s;
+}
+
+.music-cardAblum a:hover .arrow {
+  transform: translateX(4px);
+}

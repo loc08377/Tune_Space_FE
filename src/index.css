@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+/* phan nay la backgrou app*/
+ --bg-deep-purple: #170f23;
+  --bg-gradient-blue-purple: linear-gradient(to bottom, #9aa7f1, #4818a1);
+  --bg-gradient-pink-purple: linear-gradient(to bottom, #fcc6c6, #4818a1);
+
+}

@@ -1,0 +1,41 @@
+.title {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: var(--color_footer);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 1rem;
+  color: #a0a0a0;
+  margin-bottom: 50px;
+  line-height: 1.5;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.title_name_artist{
+    color: var(--color_footer);
+
+}
+
+
+.music-card {
+  border-radius: 20px;
+  padding: 25px 15px;
+  text-align: center;
+  color: white;
+  width: 220px;
+  /* Viền mỏng, xanh dương mờ nhẹ */
+  border: 1px solid rgba(100, 180, 255, 0.2);
+  /* Glow xanh dương nhè nhẹ */
+  box-shadow: 0 0 20px rgba(100, 180, 255, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.music-card:hover {
+  /* Khi hover, glow sáng hơn tí nữa */
+  box-shadow: 0 0 18px rgba(100, 180, 255, 0.15);
+}
+

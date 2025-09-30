@@ -1,0 +1,19 @@
+.wrapper {
+    position: relative;
+}
+
+.banner {
+    transition: transform 0.9s ease, opacity 0.9s ease;
+    background-attachment: white;
+}
+
+.hidden {
+    transform: translateY(-100%); /* Di chuyển banner lên trên khỏi trang */
+    opacity: 0; /* Ẩn banner khi cuộn xuống 100px */
+}
+
+.sliderSlickWrapper {
+    transform: translateY(-25%); /* Di chuyển lên 100px */
+    transition: transform 0.5s ease-in-out;
+}
+

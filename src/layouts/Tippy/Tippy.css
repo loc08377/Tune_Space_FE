@@ -1,0 +1,11 @@
+
+.icon-tippy {
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.icon-tippy:hover {
+  color: #00aaff; 
+}

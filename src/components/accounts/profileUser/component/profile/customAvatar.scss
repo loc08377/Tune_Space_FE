@@ -1,0 +1,87 @@
+.zing-choice-card {
+  width: 180px;
+  height: 180px;
+  position: relative;
+  margin: 10px;
+
+  .zing-frame {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #000;
+  }
+
+  .zing-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+
+  .zing-border {
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    border: 3px solid transparent;
+    background: linear-gradient(135deg, #f0f, #0ff);
+    -webkit-mask: 
+      linear-gradient(#fff 0 0) content-box, 
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+    padding: 3px;
+    z-index: 2;
+  }
+
+  .zing-label {
+    position: absolute;
+    top: 12px;
+    left: -10px;
+    transform: rotate(-90deg);
+    transform-origin: left top;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    z-index: 3;
+  }
+
+  .zing-name {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+    z-index: 3;
+    text-align: center;
+    word-break: break-word;
+  }
+
+
+  @media (max-width: 768px) {
+    width: 30%;
+    aspect-ratio: 1 / 1; // giữ vuông khi co lại
+    .zing-frame {
+      border-radius: 50%;
+    }
+
+    .zing-avatar,
+    .zing-border {
+      border-radius: 50%;
+    }
+
+    .zing-name {
+      font-size: 12px;
+      bottom: 10px;
+    }
+
+    .zing-label {
+      font-size: 10px;
+      top: 10px;
+    }
+  }
+}

@@ -1,0 +1,18 @@
+.text-color-song-list {
+  color: var(--text_color_profile_content);
+}
+
+/* songList.css */
+@media (max-width: 768px) {
+  .song-header .col-4, /* Album */
+  .song-header .col-2, /* Thời gian */
+  .song-item-album,     /* album trong SongItem */
+  .song-item-duration { /* duration trong SongItem */
+    display: none !important;
+  }
+
+  .song-header .col-6 {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

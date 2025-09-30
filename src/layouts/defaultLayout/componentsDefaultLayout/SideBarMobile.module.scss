@@ -1,0 +1,149 @@
+.wrapper {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0; /* Gắn sát đáy */
+  height: 70vh; /* Chiều cao 70% viewport */
+  width: 100vw;
+  z-index: 9999;
+  background-color: #34224f;
+
+  .inner {
+    .btn_close_control {
+      position: absolute;
+      right: 10px;
+      top: 10px;
+      padding: 10px;
+      font-size: 25px;
+      color: #fff;
+    }
+
+    .title_song_section {
+      display: flex;
+      flex-direction: column;
+      margin-top: 20px;
+      height: 65vh;
+      align-items: center;
+      justify-content: center;
+      padding: 0 60px;
+    }
+
+    .song_img {
+      overflow: hidden;
+      width: 70vw;
+      max-width: 260px;
+      aspect-ratio: 1/1;
+      border-radius: 999px;
+      box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 1px 6px rgba(0, 0, 0, 0.4),
+        inset 0 1px 1px hsla(0, 14%, 5%, 0.4);
+    }
+    .song_img img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+    .spinThumb {
+      animation: spin linear 15s infinite;
+    }
+    .stopThumb {
+      animation: stopSpin ease 0.5s;
+    }
+    .title_main {
+      display: flex;
+      flex-direction: column;
+      margin-top: 20px;
+      align-items: center;
+      gap: 10px;
+
+      .name_song {
+        font-size: 25px;
+        font-weight: 500;
+        color: #fff;
+        text-align: center;
+      }
+
+      .name_singer {
+        font-size: 14px;
+        font-weight: 500;
+        color: #dbdbdbc4;
+      }
+
+      .btn_headphone {
+        margin-left: 5px;
+        color: #fff;
+        text-shadow: -1px 1px 3px rgb(0, 0, 0);
+        font-size: 12px;
+      }
+    }
+
+    .controls_main {
+      position: fixed;
+      bottom: 10%;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+
+.on {
+  animation: slideTop ease 0.7s;
+}
+
+.off {
+  animation: slideBot ease 0.7s;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes stopSpin {
+  from {
+    transform: rotate(180deg);
+  }
+  to {
+    transform: rotate(0);
+  }
+}
+
+@keyframes slideBot {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes slideTop {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.fixed_cancel {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100vw;
+  height: 50px;
+  background-color: #190830;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 18px;
+  cursor: pointer;
+  user-select: none;
+  z-index: 10000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* viền trên nếu muốn */
+}

@@ -1,0 +1,33 @@
+.text-color-song-item {
+  color: var(--color_footer);
+}
+
+.duration-icon {
+  display: none;
+  transition: opacity 0.2s ease;
+}
+
+.duration-text {
+  display: inline;
+  transition: opacity 0.2s ease;
+}
+
+.song-item:hover .duration-text {
+  display: none;
+}
+  
+.song-item:hover .duration-icon {
+  display: inline;
+  opacity: 1;
+}
+
+.song-artist {
+  display: -webkit-box;
+  -webkit-line-clamp: 1; /* Giới hạn tối đa 2 dòng */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Hiển thị dấu ... khi bị cắt */
+  white-space: normal; /* Cho phép xuống dòng */
+  max-width: 100%; /* Đảm bảo không vượt quá container */
+}
+

@@ -1,0 +1,47 @@
+.player_control_right {
+    display: flex;
+    width: 30%;
+    flex-direction: row;
+    margin-right: 20px;
+    justify-content: flex-end;
+    align-items: center;
+    @media (max-width: 600px) {
+        //mobile
+        width: auto;
+        margin: 0 5px;
+    }
+}
+
+.player_controls_right_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+// danh sacch phat bên tay phảu nha
+.wrapper-recommend {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Ẩn ngoài màn hình */
+    width: 21%;
+    height: 100vh;
+    background: linear-gradient(to bottom, #23364a, #101822);
+    color: #fff;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+    transition: right 0.4s ease;
+    // nằm sau thanh playList
+    z-index: 1041; // nam tren header (1040) va duoi control (1042)
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapper-recommend-active{
+    right: 0;
+}
+
+.value-volume,
+.toggle-sidebar-icon{
+    color:var(--color_footer);
+  }
+
